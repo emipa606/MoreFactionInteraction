@@ -107,7 +107,6 @@ public class WorldObjectComp_SettlementBumperCropComp : WorldObjectComp
         var allMembersCapableOfGrowing = AllCaravanMembersCapableOfGrowing(caravan);
         var totalYieldPowerForCaravan = CalculateYieldForCaravan(allMembersCapableOfGrowing);
 
-        //TODO: Calculate a good amount
         //v1 (first vers): base of 20 * Sum of plant harvest yield * count * avg grow skill (20 * 2.96 * 3 * 14.5) = ~2579 or 20*5.96*6*20 = 14400
         //v2 (2018/08/03): base of 50 * avg of plant harvest yield * count * avg grow skill (50 * 0.99 * 3 * 14.5) = ~2153 or 40*0.99*6*20 = 4752 ((5940 for 50))
         //v3 (2018/12/18): base of 50 * avg of plant harvest yield * (count*0.75) * avg grow skill = (50 * 0.99 * (2.25) * 14.5 = ~1615 or (50 * 0.99 * (4.5) * 20 = 4455

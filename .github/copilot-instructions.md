@@ -1,73 +1,108 @@
-# Copilot Instructions for More Faction Interaction (Continued)
+md
+# GitHub Copilot Instructions for More Faction Interaction (Continued) Mod
 
 ## Mod Overview and Purpose
-More Faction Interaction (Continued) is an ambitious expansion mod for RimWorld designed to enhance your gameplay by introducing intricate and meaningful interactions with in-game factions. The mod, originally created by Mehni and updated by Taranchuk, integrates a wide variety of events and features to make the game's world dynamic and alive. The goal of the mod is to provide a more immersive experience by enriching the diplomatic, trade, and societal interactions you have with the various factions that occupy the game world.
+
+**More Faction Interaction (Continued)** is a RimWorld mod that enhances faction interactions, making the world more dynamic and engaging. This mod builds upon the work of Mehni and has been updated by Taranchuk. The primary goal is to bring more meaningful faction relations, improve trade interactions, and add a variety of new world events to enrich the gameplay experience.
 
 ## Key Features and Systems
 
 ### Meaningful Faction Relations
-- **Trust and Rewards**: Building trust with factions will lead to rewards such as better trade deals or alliances.
-- **Inter-Faction Marriages**: Factions can intermarry, fostering stronger alliances and relations between them.
-- **Faction Assistance Requests**: Factions may call upon your colony for labor or other forms of assistance.
-- **Favor Exchange**: Gain favors through meaningful actions and redeem them with factions for various advantages.
-- **Increased World Events**: Experience a higher frequency of world-altering events as you build relationships with factions.
+- **Trust and Rewards**: Build up trust with factions to receive rewards.
+- **Inter-Faction Marriages**: Cement relations through inter-faction marriages.
+- **Help Factions**: Assist factions in recovering from setbacks and call upon them for labor.
+- **Favours for Favours**: Implement a system of favours and repayments between factions.
+- **Increased World Events**: More frequent and varied world events driven by faction interactions.
 
 ### Trade Improvements
-- **Specialized Traders**: Encounter traders desperate for specific goods, creating unique selling opportunities.
-- **Increased Trade Frequency**: Build relationships to increase the frequency of visiting traders.
-- **Richer Traders**: As trust grows, traders arrive with more resources and better offers.
-- **Higher Quality Goods**: Stronger faction relations lead to traders offering higher quality goods.
+- **Specialised Traders**: Traders may require specific goods.
+- **More Frequent Traders**: Treat traders well to increase their frequency.
+- **Traders' Wealth**: Build up trust to make traders richer.
+- **Higher Quality Goods**: Improved goods quality as relations improve.
 
-### Living World
-- **Pirate Outposts**: Pirates expand their territories, leading to new challenges and events.
-- **Annual Exposition**: Show off your skills at a yearly expo; success might lead to hosting opportunities.
-- **Roadworks and Infrastructure**: Allies can build roads, improving travel and trade, while functioning as a silver expenditure.
+### A Living World
+- **Pirates and Outposts**: Pirates spread out and grow outposts, demanding tribute if close.
+- **Yearly Expositions**: Show off skills at the yearly exposition, with potential rewards.
+- **Roadworks**: Allies build roads as a silver sink to strengthen ties and increase trade.
+- **Squatters**: Abandoned settlements may be reclaimed for use.
 
 ### Warring Factions
-- **Faction Conflicts**: Navigate brewing unrest between factions, with opportunities to support, remain neutral, or profit from the chaos.
-
-### Event Highlights
-- **Diplomatic Marriages**
-- **Reverse Trade Requests**
-- **Bumper Crops**
-- **Hunter's Lodge**
-- **Pirate Extortion**
-- **Mystical Shaman**
-- **Annual Expo**
-- **Squatters**
-- **Roadworks**
-- **Faction WAR**
+- **Unrest**: Two factions may become rivals, requiring player intervention.
 
 ## Coding Patterns and Conventions
 
-### C# Coding Practices
-- **Namespace Organization**: Ensure logical grouping of classes by functionality.
-- **Commenting and Documentation**: Use XML comments for all public methods and classes to enhance code readability and maintainability.
-- **Consistent Naming Conventions**: Utilize PascalCase for class names and methods, camelCase for variables, and ALL_UPPERCASE for constants.
-- **Encapsulation**: Favor `private` or `protected` accessors for member variables, exposing them via properties when necessary.
+### C# Coding Patterns
+- **Harmony Patching**: Utilize Harmony to patch existing RimWorld methods for additional functionality.
+- **Modular Design**: Organize code into modules for better maintainability and readability.
+- **Event Handling**: Implement event handlers for faction interactions and world events.
 
 ### XML Integration
-The mod utilizes XML for event definitions and responses:
-- **Event Definitions**: Structured in XML files such as `AnnualExpoEvents.xml`, defining the parameters and logic for each world event.
-- **Choice Letters**: Custom choice letters are defined in XML to facilitate user interaction with faction events.
+- **Def Files**: Use XML definition files to customize and extend RimWorld's data structures.
+- **Custom Choice Letters**: Define custom choice letters for unique faction interactions.
+- **RuleDefs**: Add new rule definitions for kitchen and symbol resolver rules.
 
-### Harmony Patching
-Harmony is essential for modifying base game methods to introduce new behaviors:
-- **Prefix and Postfix Methods**: Use patches judiciously to modify or extend existing methods without breaking core functionalities.
-- **Maintain Compatibility**: Ensure patches are reversible and maintain game stability when the mod is not active.
+## XML Integration
+
+### Def Files
+- **CustomChoiceLetters.xml**: Contains custom letter definitions for unique faction interactions.
+- **RuleDefs**: Includes rule definitions for kitchen and symbol resolver rules.
+- **Events**: Contains event definitions for various world events, such as the Annual Expo.
+
+### Example XML Snippet
+xml
+<Defs>
+  <EventDef Name="MoreFactionInteraction.EventDef">
+    <label>Annual Expo</label>
+    <description>The annual expo brings together various factions for a display of skills and goods.</description>
+    <category>MoreFactionInteraction</category>
+    <durationDays>7</durationDays>
+    <outcome>
+      <positive>Chance to gain favor with participating factions.</positive>
+      <negative>Chance to incur debt with factions that do not participate.</negative>
+    </outcome>
+  </EventDef>
+</Defs>
+
+
+## Harmony Patching
+
+### Example Harmony Patch
+csharp
+using HarmonyLib;
+
+public class HarmonyPatches
+{
+    [HarmonyPatch(typeof(Faction), "GetGoodWill", new Type[] { typeof(Faction) })]
+    public static class Faction_GetGoodWill_Patch
+    {
+        [HarmonyPostfix]
+        public static void Postfix(Faction __instance, Faction other, ref int __result)
+        {
+            // Custom logic to modify faction goodwill
+            // Example: Increase goodwill based on certain conditions
+        }
+    }
+}
+
 
 ## Suggestions for Copilot
-- **Autocomplete for Modding API**: Enable Copilot to suggest completes for frequently used RimWorld modding APIs and Harmony patching templates.
-- **XML Def Autocompletion**: Provide intelligent suggestions for defining new `IncidentDef`, `LetterDef`, and other XML nodes relevant to RimWorld modding.
-- **Code Snippets for Common Patterns**: Offer snippets for recurring tasks, such as generating new trade caravans or handling custom event logic.
-- **Error Handling Practices**: Suggest robust error handling and logging practices throughout the mod's codebase.
 
-## Additional Notes
-To improve compatibility and mod behavior, it's recommended to load More Faction Interaction at the bottom of your mod list. For comprehensive bug reporting and support, use the designated Discord channel or upload logs directly using the Log Uploader.
+### General Tips
+- **Code Completion**: Use Copilot for quick code completion and generation of Harmony patches.
+- **XML Snippets**: Utilize Copilot to generate XML def snippets for custom definitions.
+- **Event Handling**: Assist in implementing event handlers for faction and world interactions.
 
-If you have any solutions or modifications, consider contributing back to the GitHub repository to help improve the mod further.
+### Specific Requests
+- **Modular Design**: Generate code snippets for creating new modules or extending existing ones.
+- **Harmony Patching**: Provide examples and templates for creating Harmony patches.
+- **XML Integration**: Assist in creating and editing XML definition files.
 
-Happy modding!
+### Example Request
+- **Generate a Harmony Patch**: Please provide an example of a Harmony patch that modifies the `GetGoodWill` method of the `Faction` class.
+
+## Conclusion
+
+By following these guidelines, developers can effectively utilize GitHub Copilot to enhance the More Faction Interaction (Continued) mod, ensuring a rich and dynamic faction interaction experience in RimWorld.
 
 ## Project Solution Guidelines
 - Relevant mod XML files are included as Solution Items under the solution folder named XML, these can be read and modified from within the solution.
@@ -78,7 +113,17 @@ Happy modding!
 - For any new documentation, update this copilot-instructions.md file rather than creating separate documentation files.
 
 
+## Temporary files
+
+- Do not create temporary files, build output, test artifacts, or Copilot session
+  folders inside the mod root.
+- Store temporary artifacts under `%USERPROFILE%\CopilotTemp\[modname]`.
+- Direct build and test output there as well, without changing project settings.
+- Clean up task-specific temporary artifacts when finished.
+
 ## Hard rules (must follow)
 - Do NOT run commands that modify the repo (no git commit, git apply, dotnet format) unless explicitly asked.
 - Prefer minimal reads: read only the smallest code region needed (around the suspicious lines).
+- When mentioning SonarQube issues, automatically use the SonarQube MCP service to fetch and address issues instead of making inferred fixes without querying SonarQube first.
+- When mentioning the rimworld log, automatically use the Rimworld MCP service to fetch the log.
 

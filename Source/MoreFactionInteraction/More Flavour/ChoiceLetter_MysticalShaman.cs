@@ -11,10 +11,10 @@ namespace MoreFactionInteraction;
 public class ChoiceLetter_MysticalShaman : ChoiceLetter
 {
     private static readonly IntRange TimeoutDaysRange = new(5, 15);
-    public Faction faction;
-    public int fee;
-    public Map map;
-    public PlanetTile tile;
+    private Faction faction;
+    private int fee;
+    private Map map;
+    private PlanetTile tile;
 
     public override IEnumerable<DiaOption> Choices
     {

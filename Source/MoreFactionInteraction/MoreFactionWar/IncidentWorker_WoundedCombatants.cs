@@ -84,7 +84,7 @@ public class IncidentWorker_WoundedCombatants : IncidentWorker
             var usedWeaponDef = weapon;
             var damageDef =
                 usedWeaponDef?.Verbs?[0]?.defaultProjectile?.projectile
-                    ?.damageDef; //null? check? All? THE? THINGS!!!!?
+                    ?.damageDef;
             if (usedWeaponDef != null && damageDef == null)
             {
                 usedWeaponDef = null;
@@ -92,7 +92,6 @@ public class IncidentWorker_WoundedCombatants : IncidentWorker
 
             CustomFaction_HealthUtility.DamageUntilDownedWithSpecialOptions(woundedCombatant,
                 true, damageDef, usedWeaponDef);
-            //todo: maybe add some story logging.
             pawnlist.Add(woundedCombatant);
         }
 

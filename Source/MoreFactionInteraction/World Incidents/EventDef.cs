@@ -7,7 +7,7 @@ namespace MoreFactionInteraction;
 
 public class EventDef : Def
 {
-    public readonly Type workerClass = typeof(EventRewardWorker);
+    private readonly Type workerClass = typeof(EventRewardWorker);
 
     public readonly float xPGainFirstLoser = 2000f;
     public readonly float xPGainFirstOther = 1000f;
@@ -15,11 +15,11 @@ public class EventDef : Def
     public readonly float xPGainFirstPlace = 4000f;
     public List<SkillDef> learnedSkills;
 
-    [MustTranslate] public string outcomeFirstLoser;
-
     [MustTranslate] public string outComeFirstOther;
 
     [MustTranslate] public string outComeFirstPlace;
+
+    [MustTranslate] public string outcomeFirstLoser;
 
     public StatDef relevantStat;
     public ThingSetMakerDef rewardFirstLoser;
@@ -30,16 +30,15 @@ public class EventDef : Def
 
     [MustTranslate] public string themeDesc;
 
-    [Unsaved] private EventRewardWorker workerInt;
-
     //don't know why vanilla caches it but there's prolly good reason for it.
+    [field: Unsaved]
     public EventRewardWorker Worker
     {
         get
         {
-            workerInt ??= (EventRewardWorker)Activator.CreateInstance(workerClass);
+            field ??= (EventRewardWorker)Activator.CreateInstance(workerClass);
 
-            return workerInt;
+            return field;
         }
     }
 }

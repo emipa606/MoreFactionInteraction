@@ -1,7 +1,5 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <MFI_ReverseTradeRequest.label>Торговый запрос</MFI_ReverseTradeRequest.label>
-  <MFI_ReverseTradeRequest.letterLabel>Торговый запрос</MFI_ReverseTradeRequest.letterLabel>
   <MFI_BumperCropRequest.label>Запрос на сбор урожая</MFI_BumperCropRequest.label>
   <MFI_Quest_PeaceTalks.label>Война у нас на пороге?</MFI_Quest_PeaceTalks.label>
   <MFI_Quest_PeaceTalks.letterLabel>Фракционные беспорядки</MFI_Quest_PeaceTalks.letterLabel>

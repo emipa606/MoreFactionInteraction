@@ -16,8 +16,8 @@ public class Buff_Emanator : Buff
     private static readonly float defaultDisplayRadius = ThingDefOf.PsychicEmanator.specialDisplayRadius;
 
     private static readonly float defaultPowerConsumption =
-        (float)basePowerConsumptionFieldInfo.GetValue(
-            ThingDefOf.PsychicEmanator.GetCompProperties<CompProperties_Power>());
+        (float)(basePowerConsumptionFieldInfo.GetValue(
+            ThingDefOf.PsychicEmanator.GetCompProperties<CompProperties_Power>()) ?? 0f);
 
     public static void Reset()
     {

@@ -1,7 +1,5 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <MFI_ReverseTradeRequest.label>Richiesta di commercio</MFI_ReverseTradeRequest.label>
-  <MFI_ReverseTradeRequest.letterLabel>Richiesta di commercio</MFI_ReverseTradeRequest.letterLabel>
   <MFI_BumperCropRequest.label>Richiesta di raccola</MFI_BumperCropRequest.label>
   <MFI_Quest_PeaceTalks.label>La guerra sta arrivando?</MFI_Quest_PeaceTalks.label>
   <MFI_Quest_PeaceTalks.letterLabel>Tensione tra fazioni</MFI_Quest_PeaceTalks.letterLabel>

@@ -1,6 +1,7 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.Linq;
+using System.Reflection;
 using System.Reflection.Emit;
 using Fluffy_Relations;
 using HarmonyLib;
@@ -75,18 +76,12 @@ public static class HarmonyPatches
             AccessTools.Method(typeof(WorldReachabilityUtility), nameof(WorldReachabilityUtility.CanReach)),
             postfix: new HarmonyMethod(typeof(HarmonyPatches), nameof(WorldReachUtility_PostFix)));
 
-#if DEBUG
-            harmony.Patch(AccessTools.Method(typeof(DebugWindowsOpener), "ToggleDebugActionsMenu"),
-                transpiler: new HarmonyMethod(typeof(HarmonyPatches),
-                    nameof(DebugWindowsOpener_ToggleDebugActionsMenu_Patch)));
-#endif
-
         harmony.Patch(AccessTools.Method(typeof(ThoughtWorker_PsychicEmanatorSoothe), "CurrentStateInternal"),
             transpiler: new HarmonyMethod(typeof(HarmonyPatches), nameof(PsychicEmanatorSoothe_Transpiler)));
 
         harmony.Patch(AccessTools.Method(typeof(Faction), nameof(Faction.Notify_RelationKindChanged)),
             postfix: new HarmonyMethod(typeof(HarmonyPatches), nameof(Notify_RelationKindChanged)));
-        harmony.PatchAll();
+        harmony.PatchAll(Assembly.GetExecutingAssembly());
         if (ModsConfig.ActiveModsInLoadOrder.All(m => m.Name != "Relations Tab"))
         {
             return;

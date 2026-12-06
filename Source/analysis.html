@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="color-scheme" content="light dark">
+<title>More Faction Interaction (Continued) analysis</title>
+</head>
+<body>
+<h1>More Faction Interaction (Continued) analysis</h1>
+<h2 id="recommendations">Recommendations</h2>
+<h3 id="card-backed-quick-wins">Card-backed quick wins</h3>
+<h4 id="priority-1-fix-french-translation-errors-trello-card">Priority 1: Fix French translation errors (<a href="https://trello.com/c/aboA9vrT">Trello Card</a>)</h4>
+<p><strong>Implementation idea:</strong> Integrate the provided translation fixes into the mod's translation files. This will correct the French translations reported in the TranslationReport.
+<strong>Confidence:</strong> High
+<strong>Source:</strong> Trello card</p>
+<h3 id="semantic-summary-suggestions-no-trello-cards">Semantic-summary suggestions (no Trello cards)</h3>
+<h4 id="priority-2-add-setting-to-disable-diplomatic-marriages">Priority 2: Add setting to disable diplomatic marriages</h4>
+<p><strong>Implementation idea:</strong> Introduce a new configuration option in the mod's settings menu to toggle diplomatic marriages on or off. This can be done by adding a boolean setting and checking its value before triggering diplomatic marriage events.
+<strong>Confidence:</strong> High
+<strong>Source:</strong> Semantic summary (no Trello card)</p>
+<h4 id="priority-3-ensure-compatibility-with-rim-war">Priority 3: Ensure compatibility with Rim War</h4>
+<p><strong>Implementation idea:</strong> Investigate the compatibility issues with Rim War and identify any patches or hooks that need to be adjusted or removed to allow caravan attacks. This may involve checking for conflicts with other mods or modifying existing harmony patches.
+<strong>Confidence:</strong> Medium
+<strong>Source:</strong> Semantic summary (no Trello card)</p>
+<h2 id="deferred-work-section">Deferred-work section</h2>
+<h4 id="issue-2-compatibility-with-rim-war-trello-card">Issue 2: Compatibility with Rim War (<a href="https://trello.com/c/eQuqYiO6">Trello Card</a>)</h4>
+<p><strong>Description:</strong> The mod is incompatible with Rim War, preventing players from attacking other factions' caravans on the map.
+<strong>Implementation idea:</strong> Review and refactor harmony patches to ensure they do not interfere with Rim War's functionality. This may involve isolating specific patches or adding conditional checks to bypass them when Rim War is active.
+<strong>Confidence:</strong> Low
+<strong>Source:</strong> Trello card</p>
+
+</body>
+</html>

@@ -10,12 +10,12 @@ namespace MoreFactionInteraction;
 [Obsolete]
 public class ChoiceLetter_ReverseTradeRequest : ChoiceLetter
 {
-    public Faction faction;
-    public int fee = 100;
-    public IncidentParms incidentParms;
-    public Map map;
-    public ThingCategoryDef thingCategoryDef;
-    public PlanetTile tile;
+    private Faction faction;
+    private int fee = 100;
+    private IncidentParms incidentParms;
+    private Map map;
+    private ThingCategoryDef thingCategoryDef;
+    private PlanetTile tile;
 
     public override IEnumerable<DiaOption> Choices
     {

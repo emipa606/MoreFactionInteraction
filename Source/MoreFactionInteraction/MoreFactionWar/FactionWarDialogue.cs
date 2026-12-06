@@ -97,17 +97,17 @@ public class FactionWarDialogue(
         factionWarNegotiationsOutcome =
             "Something went wrong with More Faction Interaction. Please contact mod author.";
 
-        if (desiredOutcome is DesiredOutcome.CURRY_FAVOUR_FACTION_ONE or DesiredOutcome.CURRY_FAVOUR_FACTION_TWO)
+        switch (desiredOutcome)
         {
-            factionWarNegotiationsOutcome = CurryFavour(badOutcomeWeightFactor, goodOutcomeWeightFactor);
-        }
-        else if (desiredOutcome == DesiredOutcome.SABOTAGE)
-        {
-            factionWarNegotiationsOutcome = Sabotage(badOutcomeWeightFactor, goodOutcomeWeightFactor);
-        }
-        else if (desiredOutcome == DesiredOutcome.BROKER_PEACE)
-        {
-            factionWarNegotiationsOutcome = BrokerPeace(badOutcomeWeightFactor, goodOutcomeWeightFactor);
+            case DesiredOutcome.CURRY_FAVOUR_FACTION_ONE or DesiredOutcome.CURRY_FAVOUR_FACTION_TWO:
+                factionWarNegotiationsOutcome = CurryFavour(badOutcomeWeightFactor, goodOutcomeWeightFactor);
+                break;
+            case DesiredOutcome.SABOTAGE:
+                factionWarNegotiationsOutcome = Sabotage(badOutcomeWeightFactor, goodOutcomeWeightFactor);
+                break;
+            case DesiredOutcome.BROKER_PEACE:
+                factionWarNegotiationsOutcome = BrokerPeace(badOutcomeWeightFactor, goodOutcomeWeightFactor);
+                break;
         }
     }
 

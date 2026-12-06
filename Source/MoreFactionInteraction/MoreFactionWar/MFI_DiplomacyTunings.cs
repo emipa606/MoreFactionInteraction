@@ -11,9 +11,9 @@ public static class MFI_DiplomacyTunings
         new CurvePoint(1.5f, 0.4f)
     ];
 
-    public static readonly IntRange GoodWill_FactionWarPeaceTalks_ImpactHuge = new(50, 80);
-    public static readonly IntRange GoodWill_FactionWarPeaceTalks_ImpactBig = new(30, 70);
-    public static readonly IntRange GoodWill_FactionWarPeaceTalks_ImpactMedium = new(20, 50);
+    private static readonly IntRange GoodWill_FactionWarPeaceTalks_ImpactHuge = new(50, 80);
+    private static readonly IntRange GoodWill_FactionWarPeaceTalks_ImpactBig = new(30, 70);
+    private static readonly IntRange GoodWill_FactionWarPeaceTalks_ImpactMedium = new(20, 50);
     public static readonly IntRange GoodWill_FactionWarPeaceTalks_ImpactSmall = new(10, 30);
 
     public static readonly IntRange GoodWill_DeclinedMarriage_Impact = new(-5, -15);

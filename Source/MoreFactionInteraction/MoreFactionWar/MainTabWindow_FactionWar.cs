@@ -13,14 +13,10 @@ public class MainTabWindow_FactionWar : MainTabWindow_Factions
     private static Texture2D factionOneColorTexture;
     private static Texture2D factionTwoColorTexture;
 
-
-    //[TweakValue("MainTabWindow_FactionWar", -100f, 150f)]
     private static readonly float yMaxOffset = 0;
 
-    //[TweakValue("MainTabWindow_FactionWar", -50f, 50f)]
     private static readonly float yPositionBar = 33;
 
-    //[TweakValue("MainTabWindow_FactionWar", -50f, 50f)]
     private static readonly float barHeight = 32;
 
     public static void ResetBars()

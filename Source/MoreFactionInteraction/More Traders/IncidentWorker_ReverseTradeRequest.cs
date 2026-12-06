@@ -29,7 +29,6 @@ public class IncidentWorker_ReverseTradeRequest : IncidentWorker
             return false;
         }
 
-        //TODO: look into making the below dynamic based on requester's biome, faction, pirate outpost vicinity and other stuff.
         var thingCategoryDef = DetermineThingCategoryDef();
 
         var letterToSend = DetermineLetterToSend(thingCategoryDef);

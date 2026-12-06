@@ -8,7 +8,6 @@ public class SymbolResolver_HuntersLodgeBase : SymbolResolver
 {
     public override void Resolve(ResolveParams rp)
     {
-        //Map map = BaseGen.globalSettings.map;
         var faction = rp.faction ?? Find.FactionManager.RandomAlliedFaction();
         var num = 0;
 

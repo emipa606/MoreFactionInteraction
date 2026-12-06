@@ -13,7 +13,7 @@ public class CaravanArrivalAction_VisitFactionWarPeaceTalks : CaravanArrivalActi
     {
     }
 
-    public CaravanArrivalAction_VisitFactionWarPeaceTalks(FactionWarPeaceTalks factionWarPeaceTalks)
+    private CaravanArrivalAction_VisitFactionWarPeaceTalks(FactionWarPeaceTalks factionWarPeaceTalks)
     {
         this.factionWarPeaceTalks = factionWarPeaceTalks;
     }

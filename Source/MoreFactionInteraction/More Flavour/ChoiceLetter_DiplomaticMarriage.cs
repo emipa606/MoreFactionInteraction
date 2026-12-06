@@ -109,8 +109,6 @@ public class ChoiceLetter_DiplomaticMarriage : ChoiceLetter
             : null);
 
         Faction.OfPlayer.ideos?.RecalculateIdeosBasedOnPlayerPawns();
-
-        //todo: maybe plan visit, deliver dowry, do wedding.
     }
 
     public override void ExposeData()

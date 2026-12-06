@@ -46,12 +46,9 @@ public class MapComponent_GoodWillTrader(Map map) : MapComponent(map)
         get
         {
             //intermingled :D
-            foreach (var faction in NextFactionInteraction.Keys)
+            foreach (var faction in NextFactionInteraction.Keys.Where(f => !timesTraded.ContainsKey(f)))
             {
-                if (!timesTraded.Keys.Contains(faction))
-                {
-                    timesTraded.Add(faction, 0);
-                }
+                timesTraded.Add(faction, 0);
             }
 
             //trust betrayed, reset count.

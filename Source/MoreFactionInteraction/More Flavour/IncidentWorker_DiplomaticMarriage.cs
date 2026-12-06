@@ -86,7 +86,7 @@ public class IncidentWorker_DiplomaticMarriage : IncidentWorker
                   && (!LovePartnerRelationUtility.HasAnyLovePartner(x) ||
                       LovePartnerRelationUtility.ExistingMostLikedLovePartner(x, false)?.Faction ==
                       Faction.OfPlayer)
-            select x).TryRandomElement(out marriageSeeker); //todo: make more likely to select hostile.
+            select x).TryRandomElement(out marriageSeeker);
     }
 
     private static bool PeaceTalksExist(Faction faction)

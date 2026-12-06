@@ -1,5 +1,8 @@
 # Changelog for MoreFactionInteraction
 
+1.7.0 - Mod updated for 1.7 and passed autotests
+
+
 1.6.8 - Fixed issue with mods like rimdoctor that instantiates classes before a game exists
 
 

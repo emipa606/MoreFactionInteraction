@@ -1,5 +1,9 @@
 # Changelog for MoreFactionInteraction
 
+1.7.1 - Translation update
+Used DeepL to update translations for SpanishLatin, ChineseTraditional (繁體中文)
+
+
 1.7.0 - Mod updated for 1.7 and passed autotests
 
 

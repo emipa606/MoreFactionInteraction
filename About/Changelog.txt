@@ -1,5 +1,8 @@
 # Changelog for MoreFactionInteraction
 
+1.7.2 - Updated French-translation, thanks VincentRoth
+
+
 1.7.1 - Translation update
 Used DeepL to update translations for SpanishLatin, ChineseTraditional (繁體中文)
 

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MFI_GameOfUrComp.label>tournoi du jeu d'Ur</MFI_GameOfUrComp.label>
+  <MFI_GameOfUrComp.theme>le jeu royal d'Ur</MFI_GameOfUrComp.theme>
+  <MFI_GameOfUrComp.themeDesc>Envoyez votre meilleur joueur.</MFI_GameOfUrComp.themeDesc>
+  <MFI_GameOfUrComp.outComeFirstPlace>Avec du talent, des nerfs d'acier et une bonne dose de chance, [PAWN_nameDef] a remporté le tournoi ! Pour votre participation, vous recevez :\n\n{0}</MFI_GameOfUrComp.outComeFirstPlace>
+  <MFI_GameOfUrComp.outcomeFirstLoser>Lors d'une finale tendue, [PAWN_nameDef] a affronté la personne en tête depuis cinq ans et a perdu. Pour votre participation, vous recevez :\n\n{0}</MFI_GameOfUrComp.outcomeFirstLoser>
+  <MFI_GameOfUrComp.outComeFirstOther>Pendant la deuxième manche du cinquième tour, [PAWN_nameDef] a joué un coup qui a déconcerté son adversaire et stupéfié les arbitres. Une énorme bagarre s'est ensuivie, comme on peut le comprendre. Pour votre participation, vous recevez :\n\n{0}</MFI_GameOfUrComp.outComeFirstOther>
+  <MFI_ShootingComp.label>concours de tir</MFI_ShootingComp.label>
+  <MFI_ShootingComp.theme>un concours de tir</MFI_ShootingComp.theme>
+  <MFI_ShootingComp.themeDesc>Envoyez votre meilleure gâchette.</MFI_ShootingComp.themeDesc>
+  <MFI_ShootingComp.outComeFirstPlace>Avec une précision presque robotique, [PAWN_nameDef] a visé et touché toutes les cibles en plein centre. Très impressionnés, les juges vous ont remis :\n\n{0}</MFI_ShootingComp.outComeFirstPlace>
+  <MFI_ShootingComp.outcomeFirstLoser>La concurrence était rude cette année : de nombreux représentants de factions avaient vécu de la chasse, ou étaient bardés de prothèses bioniques (voire archotech). [PAWN_nameDef] s'est arrêté(e) en quart de finale. Pour votre participation, vous recevez :\n\n{0}</MFI_ShootingComp.outcomeFirstLoser>
+  <MFI_ShootingComp.outComeFirstOther>[PAWN_nameDef] n'a pas passé le premier tour, qui consistait à « toucher un éléphant dans un couloir ». Cette épreuve avait été ajoutée pour rire il y a des années, et personne ne l'avait encore ratée. Pour votre participation, vous recevez :\n\n{0}\n\n Cela semble bien représenter les talents de tir de [PAWN_nameDef].</MFI_ShootingComp.outComeFirstOther>
+  <MFI_CulturalSwap.label>échange culturel</MFI_CulturalSwap.label>
+  <MFI_CulturalSwap.theme>la culture et l'art</MFI_CulturalSwap.theme>
+  <MFI_CulturalSwap.themeDesc>Il y aura peut-être des affaires à faire.</MFI_CulturalSwap.themeDesc>
+  <MFI_CulturalSwap.outComeFirstPlace>Alors que les dernières lueurs du jour s'éteignaient, [PAWN_nameDef] s'est simplement installé(e) sur un tabouret de granit et a raconté sa jeunesse ([PAWN_title]). Les juges ont salué l'intimité, l'originalité et le courage de cette histoire simple, et surtout l'atmosphère qui s'en dégageait. Pour votre participation, vous recevez :\n\n{0}</MFI_CulturalSwap.outComeFirstPlace>
+  <MFI_CulturalSwap.outcomeFirstLoser>Mal préparée et venue les mains vides, votre caravane a improvisé un numéro de chant et de danse, avec [PAWN_nameDef] au centre de la scène. Le manque de répétition sautait aux yeux. Toutes les factions n'ont pas apprécié ce spectacle improvisé, mais l'effort était admirable. Pour votre participation, vous recevez :\n\n{0}</MFI_CulturalSwap.outcomeFirstLoser>
+  <MFI_CulturalSwap.outComeFirstOther>La faction hôte a ému le public aux larmes avec un spectacle éblouissant : une reconstitution dramatique de la découverte des monts du Lapin blanc par ses ancêtres. Cette pièce touchante a dépassé la barrière des langues et conquis le cœur des petits et des grands.\n\nEt puis il y a eu votre troupe. Pour votre participation, vous recevez :\n\n{0}</MFI_CulturalSwap.outComeFirstOther>
+  <MFI_ScienceFaire.label>foire scientifique</MFI_ScienceFaire.label>
+  <MFI_ScienceFaire.theme>l'échange de découvertes scientifiques</MFI_ScienceFaire.theme>
+  <MFI_ScienceFaire.themeDesc>Passionnant !</MFI_ScienceFaire.themeDesc>
+  <MFI_ScienceFaire.outComeFirstPlace>Sitôt installés, vous écoutez un grand savant, orateur puissant. Il ne vous explique rien des complexités de l'univers, mais vous en révèle la simplicité :\n\n{0}</MFI_ScienceFaire.outComeFirstPlace>
+  <MFI_ScienceFaire.outcomeFirstLoser>Votre caravane se fait une place parmi les membres d'un groupe appelé « les amateurs de science ». Ils vous offrent un peu de savoir :\n\n{0}</MFI_ScienceFaire.outcomeFirstLoser>
+  <MFI_ScienceFaire.outComeFirstOther>Fatigués par le long voyage, les membres de votre caravane ont du mal à rester éveillés pendant la conférence interminable et confuse d'un célèbre professeur. En cadeau de départ, vous recevez :\n\n{0}</MFI_ScienceFaire.outComeFirstOther>
+  <MFI_AcousticShow.label>concert acoustique</MFI_AcousticShow.label>
+  <MFI_AcousticShow.theme>un concert acoustique</MFI_AcousticShow.theme>
+  <MFI_AcousticShow.themeDesc>Vous vous demandez s'il faut apporter des bouchons d'oreille.</MFI_AcousticShow.themeDesc>
+  <MFI_AcousticShow.outComeFirstPlace>Votre caravane a passé la journée à flâner entre les stands et à admirer des instruments acoustiques en tout genre, venus de ce monde et d'ailleurs. À la tombée de la nuit, chacun a pris son instrument et un concert intimiste s'est tenu sur la scène principale. Il a remonté le moral de votre caravane. Pour votre venue, vous recevez :\n\n{0}</MFI_AcousticShow.outComeFirstPlace>
+  <MFI_AcousticShow.outcomeFirstLoser>L'exposition s'est révélée être une rencontre très chaleureuse, passée à improviser à la guitare. Quelqu'un a joué Wonderwall, mais à part ça, la soirée était détendue et a mis tout le monde de bonne humeur. Pour votre venue, vous recevez :\n\n{0}</MFI_AcousticShow.outcomeFirstLoser>
+  <MFI_AcousticShow.outComeFirstOther>Un membre de votre caravane a pris un instrument auquel il n'aurait pas dû toucher et, faute de talent musical, a cassé une corde. Les excuses n'ont pas suffi : ce maladroit a dû travailler comme machiniste le soir du concert. Comme tout le monde s'est quand même bien amusé, on lui a donné les restes de la fête :\n\n{0}</MFI_AcousticShow.outComeFirstOther>
+</LanguageData>
